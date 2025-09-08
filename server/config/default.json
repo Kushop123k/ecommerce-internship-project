@@ -1,0 +1,4 @@
+{
+    "mongoURI": "mongodb+srv://Kushal:Kushalko12@cluster0.gjegcyx.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+    "jwtSecret": "YOUR_JWT_SECRET_KEY"
+}

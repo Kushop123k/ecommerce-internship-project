@@ -1,0 +1,9 @@
+# Dependencies
+/node_modules
+/client/node_modules
+
+# Build files
+/client/dist
+
+# Env files
+.env
