@@ -9,7 +9,7 @@ export const AuthProvider = ({ children }) => {
     const [isAuthenticated, setIsAuthenticated] = useState(false);
     const [loading, setLoading] = useState(true);
 
-    const API_URL = 'https://my-internship-api.onrender.com';
+    const API_URL = 'https://my-internship-api.onrender.com/api';
 
     useEffect(() => {
         if (token) {
